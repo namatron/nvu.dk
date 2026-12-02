@@ -1,13 +1,9 @@
 {
-  "genereret": "2026-12-01T21:30+01:00",
-  "tokens_i_alt": 36658940199,
-  "kostpris_kr_i_alt": 177637.22,
+  "genereret": "2026-12-02T21:30+01:00",
+  "tokens_i_alt": 36990331143,
+  "kostpris_kr_i_alt": 180006.57,
   "kostpris_forklaring": "Hvad tokens ville koste til udbydernes API-listepris. Faktisk betaling er et fast abonnement.",
   "pr_dag": [
-    {
-      "dato": "2026-11-02",
-      "tokens": 317742292
-    },
     {
       "dato": "2026-11-03",
       "tokens": 401736260
@@ -123,6 +119,10 @@
     {
       "dato": "2026-12-01",
       "tokens": 133294258
+    },
+    {
+      "dato": "2026-12-02",
+      "tokens": 331390944
     }
   ]
 }
